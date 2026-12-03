@@ -4,5 +4,5 @@ We analysed 26,739 cultured gut bacterial genomes from 685 individuals to identi
 
 ## Resources
 
-- R and Python scripts for Figures 2–7 and Extended Data Figures 1–6. [Figure code](figures/)
+- R scripts for Figures 2–7 and Extended Data Figures 1–6. [Figure code](figures/)
 - Browse and download HGT records or search by gene, species pair, or DNA sequence. [HGT Atlas](https://fulab.web.rug.nl/HGTatlas/)
