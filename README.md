@@ -1,36 +1,7 @@
-# Repository for "Elevated microbial gene flow in the inflammatory human gut"
+# Elevated within-person gut bacterial horizontal gene transfer in long-standing Crohn’s disease
 
-Welcome to the official code repository for the manuscript titled **"Elevated microbial gene flow in the inflammatory human gut."** This repository contains the code and resources required to reproduce the main analyses, figures, and supplementary results presented in the paper.
+This repository contains the R and Python code for Figures 2–7 and Extended Data Figures 1–6. Each script reads its own input tables and generates a PDF. The main functional figure focuses on PhnB, FolP, ThiF and related metabolites.
 
-## Repository Structure
+Explore shared DNA segment records, bacterial species pairs, functional annotations and downloads in the [HGT Atlas](https://fulab.web.rug.nl/HGTatlas/).
 
-This repository is organized into several folders corresponding to different parts of the analysis and manuscript results:
-
-- **Data-preprocessing/**  
-  Scripts and utilities for preprocessing raw sequencing data, metadata, and intermediate files used in the study.
-
-- **Figure-01/**  
-  Code and resources required to reproduce Figure 1 from the manuscript.
-
-- **Figure-02/**  
-  Code and resources required to reproduce Figure 2 from the manuscript.
-
-- **Figure-03/**  
-  Code and resources required to reproduce Figure 3 from the manuscript.
-
-- **Figure-04/**  
-  Code and resources required to reproduce Figure 4 from the manuscript.
-
-- **Figure-05/**  
-  Code and resources required to reproduce Figure 5 from the manuscript.
-
-- **Supplementary-Info/**  
-  Scripts and resources for generating supplementary figures.
-
-## Contact
-
-If you have any questions or encounter any issues, please contact:
-
-**Haoran Peng**  
-**penghr21@gmail.com**
-
+The current scripts are in [figures/](figures/). See [INPUTS.md](INPUTS.md) for private input files and [DEPENDENCIES.md](DEPENDENCIES.md) for setup and commands. The current figure-code release distributes source code only. Earlier manuscript files remain in the original repository directories.
