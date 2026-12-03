@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Draw Figure 2, phylogeny, COG enrichment and pooled network from the private plotting inputs."""
+"""Draw Figure 2, phylogeny, COG enrichment and pooled network from source tables."""
 
 import os
 from pathlib import Path

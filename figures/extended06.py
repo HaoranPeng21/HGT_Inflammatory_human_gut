@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Draw Extended Data Figure 6, HGT-linked cluster counts by pangenome partition from the private plotting inputs."""
+"""Draw Extended Data Figure 6, HGT-linked cluster counts by pangenome partition from source tables."""
 
 import os
 from pathlib import Path

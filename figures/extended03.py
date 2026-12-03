@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Draw Extended Data Figure 3, cohort-specific HGT networks from the private plotting inputs."""
+"""Draw Extended Data Figure 3, cohort-specific HGT networks from source tables."""
 
 import os
 from pathlib import Path
